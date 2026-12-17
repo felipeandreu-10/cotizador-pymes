@@ -63,7 +63,7 @@ Si no hay lista de precios, o está en Excel, PDF u otro formato, seguí `refere
 
    El control no entiende el texto y puede no notar un importe en palabras o un IVA mal explicado. Comprobá vos que cada precio corresponda a su producto y cantidad, y que el borrador no prometa nada que no esté en los datos.
 
-6. **Mostrá el resultado:** primero el borrador, listo para copiar. Después, en pocas líneas, lo que la persona tiene que revisar. Avisale si una cantidad un poco mayor sale menos que la pedida, por el precio por volumen. Incluí: de qué fila salió cada precio, qué falta y qué decidiste.
+6. **Mostrá el resultado:** primero el borrador, listo para copiar. Después, en pocas líneas, lo que la persona tiene que revisar: de qué fila salió cada precio, qué falta y qué decidiste. Avisale también si, por el precio por volumen, una cantidad un poco mayor sale menos que la pedida.
 
 Los archivos temporales van en una carpeta temporal, no junto a los archivos de la persona. Si no se puede ejecutar Node, hacé las cuentas a mano, mostralas paso a paso y avisá que el control automático no se hizo.
 

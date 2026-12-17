@@ -51,7 +51,7 @@ Si no hay lista de precios, o le faltan columnas, seguí `references/preparar-li
    - "con IVA" y "sin IVA" correspondan al importe que acompañan;
    - no haya nada gratis, con descuento o con fecha que los datos no digan.
 
-7. **Mostrá el resultado:** primero el borrador, listo para copiar. Después la tabla de cuentas y, en pocas líneas, lo que la persona tiene que revisar. Avisale si una cantidad un poco mayor sale menos que la pedida, por el precio por volumen. Incluí: qué falta y qué decidiste. Recordale que confirme los importes antes de enviar.
+7. **Mostrá el resultado:** primero el borrador, listo para copiar. Después la tabla de cuentas y, en pocas líneas, lo que la persona tiene que revisar: qué falta y qué decidiste. Avisale también si, por el precio por volumen, una cantidad un poco mayor sale menos que la pedida. Recordale que confirme los importes antes de enviar.
 
 ## Reglas del borrador
 
