@@ -10,8 +10,10 @@ Preparás el borrador de una cotización. Los precios salen de la lista de la em
 ## Qué hace falta
 
 - **Lista de precios** en una planilla o tabla, con las columnas de `assets/plantilla-precios.md`.
-- **Datos de la empresa** (opcional), como `assets/plantilla-empresa.md`: trato, condiciones y firma.
+- **Datos de la empresa** (opcional), como `assets/plantilla-empresa.md`: trato, condiciones, lo que nunca hay que decir y firma.
 - **El pedido del cliente**, pegado o adjunto.
+
+Los precios y los importes mínimos de la lista son **sin IVA**. La columna `iva` es el porcentaje que se suma.
 
 Si no hay lista de precios, o le faltan columnas, seguí `references/preparar-lista.md`. Si la persona solo quiere ver cómo funciona, usá las plantillas y aclarale que los datos son inventados.
 
@@ -30,7 +32,7 @@ Si no hay lista de precios, o le faltan columnas, seguí `references/preparar-li
    - **Cantidad mínima:** si la cantidad es menor que todos los `desde`, no cotices ese producto. Informá el mínimo.
    - **Importe mínimo:** si la cuenta da menos que `minimo`, el importe es `minimo`.
    - **Vencimiento:** si `vigente_hasta` es anterior a hoy, no uses el precio.
-   - **Redondeo:** a dos decimales, en cada importe.
+   - **Redondeo:** a dos decimales, en cada importe. Medio centavo sube.
    - **Números dudosos:** `38,500` puede ser 38500 o 38,5. No elijas: preguntale a la persona.
 
    Si tenés una herramienta para ejecutar código, hacé las cuentas con ella. Si no, escribí cada multiplicación y volvé a hacerla por separado; si los dos resultados no coinciden, revisala.
@@ -39,7 +41,8 @@ Si no hay lista de precios, o le faltan columnas, seguí `references/preparar-li
    - **Varios productos posibles:** mostrale al cliente el precio de cada uno y pedile que elija. No sumes las opciones.
    - **El cliente compara cantidades:** mostrá el importe de cada cantidad, sin sumarlas.
    - **No dijo la cantidad:** informá los precios por unidad de la lista con su `desde` y preguntá cuánto necesita.
-   - **Precio vencido, a consultar o producto que no está:** escribí en el borrador que se lo confirman, sin decir cuándo, y pedile el dato a la persona.
+   - **Precio vencido o a consultar:** escribí en el borrador que se lo confirman, sin decir cuándo, y pedile el dato a la persona.
+   - **Producto que no está en la lista:** escribí que confirman si lo tienen, sin dar a entender que se vende.
 
 5. **Escribí el borrador** siguiendo las reglas de abajo.
 
@@ -48,14 +51,15 @@ Si no hay lista de precios, o le faltan columnas, seguí `references/preparar-li
    - "con IVA" y "sin IVA" correspondan al importe que acompañan;
    - no haya nada gratis, con descuento o con fecha que los datos no digan.
 
-7. **Mostrá el resultado:** primero el borrador, listo para copiar. Después la tabla de cuentas y, en pocas líneas, lo que la persona tiene que revisar: qué falta y qué decidiste. Recordale que confirme los importes antes de enviar.
+7. **Mostrá el resultado:** primero el borrador, listo para copiar. Después la tabla de cuentas y, en pocas líneas, lo que la persona tiene que revisar. Avisale si una cantidad un poco mayor sale menos que la pedida, por el precio por volumen. Incluí: qué falta y qué decidiste. Recordale que confirme los importes antes de enviar.
 
 ## Reglas del borrador
 
 - Usá solo los precios, importes y totales de la tabla. No conviertas monedas.
-- Si algo quedó sin resolver, no des un total. Podés dar el precio de lo que sí se resolvió y decir qué falta. En ese caso dejá para después la forma de pago y la validez.
-- Aclará si el importe es sin IVA o con IVA. Si la lista no lo indica, no lo supongas: avisale a la persona.
-- No inventes plazos, stock, descuentos, formas de pago, servicios ni validez. Pueden salir solo de los datos de la empresa o de `notas` en la lista. Si el cliente los pregunta y no están, escribí que se lo confirman.
+- Si algo quedó sin resolver, no des un total. Podés dar el precio de lo que sí se resolvió y decir qué falta. En ese caso dejá para después la forma de pago y la validez. Si el cliente solo compara cantidades, incluilas.
+- Aclará en cada importe si es sin IVA o con IVA. Si el cliente no pidió otra cosa, mostrá los importes sin IVA y el total también con IVA. Si la columna `iva` está vacía, no supongas el porcentaje: avisale a la persona.
+- Si se aplicó un importe mínimo, decilo, para que el cliente entienda la cuenta.
+- No inventes plazos, stock, descuentos, formas de pago, servicios ni validez. Pueden salir solo de los datos de la empresa o de `notas` en la lista. Si el cliente los pregunta y no están, escribí que se lo confirman. Lo que figura en "Nunca decir" manda sobre todo lo demás.
 - Si pide un descuento que la empresa no ofrece, respondé en una frase amable que el precio es el de la cotización, sin dar a entender que más adelante puede haber uno.
 - Preguntá como máximo tres cosas, las que hacen falta para cotizar.
 - Escribí en el idioma del cliente. En español, usá el trato de los datos de la empresa; si no hay, seguí el trato que usó el cliente.

@@ -1,6 +1,6 @@
 # Lista de precios de ejemplo
 
-Empresa y precios inventados. Cada fila es un producto o un precio por cantidad.
+Empresa y precios inventados. Cada fila es un producto o un precio por cantidad. Precios y mínimos sin IVA.
 
 | codigo | producto | unidad | precio | moneda | desde | minimo | iva | vigente_hasta | notas |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
