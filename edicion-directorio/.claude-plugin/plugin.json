@@ -5,6 +5,10 @@
   "description": "Prepara respuestas a pedidos de cotización en español. Los precios salen de tu lista, Claude muestra cada cuenta y una persona revisa antes de enviar.",
   "author": { "name": "BonsAI Agentes", "url": "https://bonsaiagentes.vercel.app" },
   "homepage": "https://bonsaiagentes.vercel.app",
+  "repository": "https://github.com/felipeandreu-10/cotizador-pymes",
+  "documentationUrl": "https://github.com/felipeandreu-10/cotizador-pymes/tree/main/edicion-directorio#readme",
+  "supportUrl": "https://github.com/felipeandreu-10/cotizador-pymes/issues",
+  "privacyPolicyUrl": "https://github.com/felipeandreu-10/cotizador-pymes/tree/main/edicion-directorio#tus-datos",
   "license": "MIT",
   "keywords": ["cotizaciones", "presupuestos", "pymes", "ventas", "español"]
 }
