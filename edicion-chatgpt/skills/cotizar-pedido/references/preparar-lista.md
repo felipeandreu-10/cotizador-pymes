@@ -1,0 +1,34 @@
+# Preparar la lista de precios
+
+El objetivo es una lista que la persona pueda mantener en su planilla de siempre.
+
+1. Pedí la lista como la tenga: Excel, CSV, PDF, foto o texto.
+2. Pasala a las columnas de `assets/plantilla-precios.md`. Copiá los precios como están escritos, con sus puntos y comas. No completes los que faltan ni corrijas los que parecen raros.
+3. Revisala fila por fila. Anotá los precios que faltan, los que se pueden leer de dos maneras (`18,500`), las monedas sin aclarar y los códigos repetidos con el mismo `desde`.
+4. Compará la cantidad de filas con la lista original. Preguntale a la persona por lo que anotaste y por las columnas que no sabés, como moneda o IVA. Mostrale hasta cinco precios para que los confirme antes de cotizar.
+5. Entregásela en el formato que use, por ejemplo Excel o CSV, y guardala donde ella diga. Si ya hay uno con ese nombre, preguntá antes de reemplazarlo.
+
+## Columnas
+
+| Columna | Obligatoria | Qué va |
+| --- | --- | --- |
+| codigo | Sí | Un código por producto. Si no tienen, creá uno corto y mostráselo |
+| producto | Sí | El nombre que usa la empresa |
+| precio | Sí | Precio por unidad, sin IVA. Si no tiene precio fijo, escribí `consultar` |
+| moneda | Sí | ARS, USD, EUR. Si no está clara, preguntá: `$` puede ser varias monedas |
+| unidad | No | Unidad, caja, hora, kilo, pallet |
+| desde | No | Cantidad desde la que vale ese precio. Para precios por volumen, repetí el código en otra fila |
+| minimo | No | Importe mínimo a cobrar por ese producto |
+| iva | No | Porcentaje, por ejemplo 21. Vacío si no lo saben |
+| vigente_hasta | No | AAAA-MM-DD. Pasada esa fecha, el precio no se usa |
+| notas | No | Lo que el cliente puede leer: plazo, medidas, qué incluye |
+
+Si la lista trae los precios con IVA incluido, no los conviertas sin preguntar.
+
+## Datos de la empresa
+
+Ofrecé completar `assets/plantilla-empresa.md` con lo que la persona ya tenga, por ejemplo dos o tres respuestas que haya mandado. Preguntá lo que falte y dejá vacío lo que no sepa.
+
+## Para volver a usarlo
+
+Los dos archivos se pueden guardar en un proyecto o en una carpeta, para no adjuntarlos cada vez.

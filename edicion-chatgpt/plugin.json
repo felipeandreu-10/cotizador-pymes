@@ -1,0 +1,61 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cotizador-pymes-bonsai-agentes",
+  "version": "1.0.0",
+  "description": "Drafts replies in Spanish to quote requests, using the small business's own price list. Every calculation is shown and a person reviews before sending.",
+  "author": {
+    "name": "BonsAI Agentes",
+    "url": "https://bonsaiagentes.vercel.app"
+  },
+  "homepage": "https://bonsaiagentes.vercel.app",
+  "repository": "https://github.com/felipeandreu-10/cotizador-pymes",
+  "license": "MIT",
+  "keywords": [
+    "quotes",
+    "price list",
+    "small business",
+    "sales",
+    "spanish",
+    "cotizaciones",
+    "presupuestos",
+    "pymes"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cotizador para pymes",
+        "shortDescription": "Quote replies in Spanish",
+        "longDescription": "For small businesses that answer quote requests in Spanish by email or WhatsApp. Paste the customer's message and attach your price list: the plugin finds each product, applies volume prices, minimum charges and VAT, shows every calculation in a table, and drafts the reply with your terms and signature.\n\nIf a quantity is missing, a price has expired or a product is not on the list, it gives no total and says what is missing. It can also help you prepare your price list from a spreadsheet, a PDF or a photo.\n\nLimitations: it needs your own price list and does not estimate prices. It does not send messages, issue invoices or give tax advice. Calculations can contain mistakes, so review the amounts before sending. Instructions and templates are in Spanish.",
+        "developerName": "BonsAI Agentes",
+        "category": "Productivity",
+        "capabilities": [
+          "Draft quote replies",
+          "Prepare price lists"
+        ],
+        "websiteURL": "https://bonsaiagentes.vercel.app",
+        "supportURL": "https://github.com/felipeandreu-10/cotizador-pymes/issues",
+        "privacyPolicyURL": "https://github.com/felipeandreu-10/cotizador-pymes/tree/main/edicion-chatgpt#privacidad",
+        "defaultPrompt": [
+          "Mostrame cómo funciona el cotizador con los datos de ejemplo.",
+          "Te paso mi lista de precios. Preparala para cotizar.",
+          "Prepará la respuesta a este pedido de precio con mi lista."
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "publication": {
+        "release_notes": "First release: quote replies in Spanish from the user's own price list, with every calculation shown.",
+        "translations": {
+          "es-AR": {
+            "subtitle": "Respondé pedidos de precio",
+            "description": "Para pymes que responden pedidos de cotización por mail o WhatsApp. Pegá el mensaje del cliente y adjuntá tu lista de precios: el plugin busca cada producto, aplica precios por cantidad, importes mínimos e IVA, muestra cada cuenta en una tabla y escribe el borrador con tus condiciones y tu firma.\n\nSi falta la cantidad, el precio venció o el producto no está en la lista, no da un total y dice qué falta. También te ayuda a preparar tu lista desde una planilla, un PDF o una foto.\n\nLímites: necesita tu lista y no estima precios. No envía mensajes, no hace facturas ni da asesoramiento impositivo. Puede equivocarse en las cuentas: revisá los importes antes de enviar."
+          },
+          "es-419": {
+            "subtitle": "Respondé pedidos de precio",
+            "description": "Para pymes que responden pedidos de cotización por mail o WhatsApp. Pegá el mensaje del cliente y adjuntá tu lista de precios: el plugin busca cada producto, aplica precios por cantidad, importes mínimos e IVA, muestra cada cuenta en una tabla y escribe el borrador con tus condiciones y tu firma.\n\nSi falta la cantidad, el precio venció o el producto no está en la lista, no da un total y dice qué falta. También te ayuda a preparar tu lista desde una planilla, un PDF o una foto.\n\nLímites: necesita tu lista y no estima precios. No envía mensajes, no hace facturas ni da asesoramiento impositivo. Puede equivocarse en las cuentas: revisá los importes antes de enviar."
+          }
+        }
+      }
+    }
+  }
+}
