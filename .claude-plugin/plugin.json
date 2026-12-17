@@ -1,0 +1,10 @@
+{
+  "name": "cotizador-pymes-bonsai-agentes",
+  "displayName": "Cotizador para pymes",
+  "version": "1.0.0",
+  "description": "Prepara respuestas a pedidos de cotización en español. Los precios salen de tu lista, un script hace las cuentas y una persona revisa antes de enviar.",
+  "author": { "name": "BonsAI Agentes", "url": "https://bonsaiagentes.vercel.app" },
+  "homepage": "https://bonsaiagentes.vercel.app",
+  "license": "MIT",
+  "keywords": ["cotizaciones", "presupuestos", "pymes", "ventas", "español"]
+}

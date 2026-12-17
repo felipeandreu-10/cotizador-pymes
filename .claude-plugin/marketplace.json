@@ -1,0 +1,12 @@
+{
+  "name": "bonsai-agentes",
+  "description": "Herramientas de BonsAI Agentes para pymes.",
+  "owner": { "name": "BonsAI Agentes" },
+  "plugins": [
+    {
+      "name": "cotizador-pymes-bonsai-agentes",
+      "source": "./",
+      "description": "Prepara respuestas a pedidos de cotización en español. Los precios salen de tu lista, un script hace las cuentas y una persona revisa antes de enviar."
+    }
+  ]
+}
